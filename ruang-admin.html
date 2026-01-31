@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruang Kendali Admin</title>
+  <link rel="stylesheet" href="admin-style.css">
+</head>
+<body>
+
+<h2>Ruang Kendali Admin Utama</h2>
+
+<section>
+  <h3>Tambah Pengguna Baru</h3>
+
+  <input id="nama" type="text" placeholder="Nama Lengkap">
+  <input id="email" type="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password Awal">
+
+  <select id="jabatan">
+    <option value="">-- Pilih Jabatan --</option>
+    <option value="pimpinan">Pimpinan Pondok</option>
+    <option value="bendahara">Bendahara</option>
+    <option value="kepala_mts">Kepala MTs</option>
+    <option value="kepala_ma">Kepala MA</option>
+    <option value="guru">Guru</option>
+    <option value="santri">Santri</option>
+  </select>
+
+  <button type="button" onclick="tambahPengguna()">
+    Simpan Pengguna
+  </button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Daftar Pengguna Sistem</h3>
+  <div id="daftarPengguna">Memuat data...</div>
+</section>
+
+<!-- ========================= -->
+<!-- FIREBASE SDK (WAJIB ADA) -->
+<!-- ========================= -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<!-- ========================= -->
+<!-- INIT FIREBASE -->
+<!-- ========================= -->
+<script src="../kendali-firebase/firebase-init.js"></script>
+
+<!-- ========================= -->
+<!-- LOGIKA ADMIN -->
+<!-- ========================= -->
+<script src="admin-logika.js"></script>
+
+</body>
+</html>

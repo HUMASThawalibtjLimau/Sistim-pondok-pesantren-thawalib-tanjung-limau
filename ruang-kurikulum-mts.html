@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Wakil Kurikulum MTs</title>
+  <link rel="stylesheet" href="kurikulum-style.css">
+</head>
+<body>
+
+<h2>Wakil Kurikulum MTs</h2>
+
+<section>
+  <h3>Tambah Mata Pelajaran</h3>
+  <input id="mapel" placeholder="Nama Mata Pelajaran">
+  <button onclick="tambahMapel('MTs')">Simpan</button>
+</section>
+
+<section>
+  <h3>Daftar Mata Pelajaran</h3>
+  <div id="daftarMapel"></div>
+</section>
+
+<section>
+  <h3>Jadwal Pelajaran</h3>
+  <input id="kelas" placeholder="Kelas">
+  <input id="hari" placeholder="Hari">
+  <input id="jam" placeholder="Jam">
+  <input id="guru" placeholder="Guru">
+  <button onclick="simpanJadwal('MTs')">Simpan Jadwal</button>
+</section>
+
+<section>
+  <h3>Daftar Jadwal</h3>
+  <div id="daftarJadwal"></div>
+</section>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="../kendali-firebase/firebase-init.js"></script>
+<script src="kurikulum-logika.js"></script>
+
+<script>
+  loadKurikulum("MTs");
+</script>
+
+</body>
+</html>

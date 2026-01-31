@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruang Kepala Asrama</title>
+  <link rel="stylesheet" href="asrama-style.css">
+</head>
+<body>
+
+<h2>Ruang Kepala Asrama</h2>
+
+<section>
+  <h3>Tambah Kamar</h3>
+  <input id="namaKamar" placeholder="Nama Kamar">
+  <input id="kapasitas" type="number" placeholder="Kapasitas">
+  <button onclick="tambahKamar()">Simpan Kamar</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Penempatan Santri Mukim</h3>
+  <input id="namaSantri" placeholder="Nama Santri">
+  <input id="kamarTujuan" placeholder="Nama Kamar">
+  <button onclick="tempatkanSantri()">Tempatkan</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Daftar Kamar & Penghuni</h3>
+  <div id="daftarKamar">Memuat...</div>
+</section>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="../kendali-firebase/firebase-init.js"></script>
+<script src="asrama-logika.js"></script>
+
+</body>
+</html>

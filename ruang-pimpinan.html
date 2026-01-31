@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Pimpinan Pondok</title>
+  <link rel="stylesheet" href="pimpinan-style.css">
+</head>
+<body>
+
+<h1>Dashboard Pimpinan Pondok Pesantren</h1>
+
+<div class="grid">
+
+  <div class="card">
+    <h3>SDM & Santri</h3>
+    <p id="jumlahGuru">Guru: -</p>
+    <p id="jumlahSantri">Santri: -</p>
+  </div>
+
+  <div class="card">
+    <h3>Akademik</h3>
+    <p id="kelasMTs">Kelas MTs: -</p>
+    <p id="kelasMA">Kelas MA: -</p>
+  </div>
+
+  <div class="card">
+    <h3>Keuangan</h3>
+    <p id="saldo">Saldo: -</p>
+  </div>
+
+  <div class="card">
+    <h3>Perpustakaan</h3>
+    <p id="jumlahBuku">Total Buku: -</p>
+    <p id="stokHabis">Stok Habis: -</p>
+  </div>
+
+  <div class="card">
+    <h3>Asrama</h3>
+    <p id="santriMukim">Mukim: -</p>
+    <p id="santriNonMukim">Non Mukim: -</p>
+  </div>
+
+  <div class="card">
+    <h3>HUMAS</h3>
+    <p id="agenda">Agenda Aktif: -</p>
+  </div>
+
+</div>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="../kendali-firebase/firebase-init.js"></script>
+<script src="pimpinan-logika.js"></script>
+
+</body>
+</html>

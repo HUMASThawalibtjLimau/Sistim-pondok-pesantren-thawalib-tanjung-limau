@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f3f5;
+  padding: 20px;
+}
+
+h1 {
+  color: #212529;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  color: #0b7285;
+}

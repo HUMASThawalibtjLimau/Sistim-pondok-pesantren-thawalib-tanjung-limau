@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  padding: 20px;
+}
+
+h2 {
+  color: #0d6efd;
+}
+
+section {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.card {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}

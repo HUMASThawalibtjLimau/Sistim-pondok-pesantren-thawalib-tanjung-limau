@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruang Bendahara Pondok</title>
+  <link rel="stylesheet" href="keuangan-style.css">
+</head>
+<body>
+
+<h2>Ruang Bendahara Pondok</h2>
+<p>Manajemen Keuangan Pondok Pesantren Thawalib Tanjung Limau</p>
+
+<section class="ringkasan">
+  <div>
+    <h3>Total Pemasukan</h3>
+    <span id="totalMasuk">Rp 0</span>
+  </div>
+  <div>
+    <h3>Total Pengeluaran</h3>
+    <span id="totalKeluar">Rp 0</span>
+  </div>
+  <div>
+    <h3>Saldo</h3>
+    <span id="saldo">Rp 0</span>
+  </div>
+</section>
+
+<hr>
+
+<section>
+  <h3>Input Transaksi</h3>
+
+  <select id="jenis">
+    <option value="">-- Jenis --</option>
+    <option value="masuk">Pemasukan</option>
+    <option value="keluar">Pengeluaran</option>
+  </select>
+
+  <input id="jumlah" type="number" placeholder="Jumlah (angka)">
+  <input id="keterangan" type="text" placeholder="Keterangan">
+
+  <button onclick="simpanTransaksi()">Simpan Transaksi</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Riwayat Transaksi</h3>
+  <div id="daftarTransaksi">Memuat data...</div>
+</section>
+
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<!-- Firebase Init -->
+<script src="../kendali-firebase/firebase-init.js"></script>
+
+<!-- Logic -->
+<script src="keuangan-logika.js"></script>
+
+</body>
+</html>

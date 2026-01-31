@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruang Kepala Perpustakaan</title>
+  <link rel="stylesheet" href="perpus-style.css">
+</head>
+<body>
+
+<h2>Ruang Kepala Perpustakaan</h2>
+
+<section>
+  <h3>Tambah Buku</h3>
+  <input id="kode" placeholder="Kode Buku">
+  <input id="judul" placeholder="Judul Buku">
+  <input id="penulis" placeholder="Penulis">
+  <input id="stok" type="number" placeholder="Stok">
+  <button onclick="tambahBuku()">Simpan Buku</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Peminjaman Buku</h3>
+  <input id="peminjam" placeholder="Nama Peminjam">
+  <input id="kodeBuku" placeholder="Kode Buku">
+  <input id="kelas" placeholder="Kelas">
+  <button onclick="pinjamBuku()">Pinjam</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Daftar Buku</h3>
+  <div id="daftarBuku">Memuat...</div>
+</section>
+
+<hr>
+
+<section>
+  <h3>Daftar Peminjaman</h3>
+  <div id="daftarPinjam">Memuat...</div>
+</section>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="../kendali-firebase/firebase-init.js"></script>
+<script src="perpus-logika.js"></script>
+
+</body>
+</html>

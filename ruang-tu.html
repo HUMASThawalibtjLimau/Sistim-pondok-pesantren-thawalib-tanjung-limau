@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruang Tata Usaha</title>
+  <link rel="stylesheet" href="tu-style.css">
+</head>
+<body>
+
+<h2>Ruang Kepala Tata Usaha</h2>
+
+<section>
+  <h3>Surat Masuk</h3>
+  <input id="noMasuk" placeholder="Nomor Surat">
+  <input id="asalMasuk" placeholder="Asal Surat">
+  <input id="perihalMasuk" placeholder="Perihal">
+  <button onclick="simpanSuratMasuk()">Simpan</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Surat Keluar</h3>
+  <input id="noKeluar" placeholder="Nomor Surat">
+  <input id="tujuanKeluar" placeholder="Tujuan">
+  <input id="perihalKeluar" placeholder="Perihal">
+  <button onclick="simpanSuratKeluar()">Simpan</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Arsip Surat</h3>
+  <div id="daftarSurat">Memuat...</div>
+</section>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="../kendali-firebase/firebase-init.js"></script>
+<script src="tu-logika.js"></script>
+
+</body>
+</html>

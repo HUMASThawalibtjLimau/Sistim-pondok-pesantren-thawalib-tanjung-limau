@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Wakil Kesiswaan</title>
+  <link rel="stylesheet" href="kesiswaan-style.css">
+</head>
+<body>
+
+<h2>Wakil Kesiswaan</h2>
+
+<section>
+  <h3>Tambah Santri</h3>
+  <input id="nama" placeholder="Nama Santri">
+  <input id="kelas" placeholder="Kelas">
+  
+  <select id="status">
+    <option value="">-- Status --</option>
+    <option value="mukim">Mukim</option>
+    <option value="non-mukim">Non Mukim</option>
+  </select>
+
+  <button onclick="tambahSantri()">Simpan Santri</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Daftar Santri</h3>
+  <div id="daftarSantri">Memuat...</div>
+</section>
+
+<hr>
+
+<section>
+  <h3>Catat Pelanggaran</h3>
+  <input id="santriPelanggaran" placeholder="Nama Santri">
+  <input id="pelanggaran" placeholder="Jenis Pelanggaran">
+  <button onclick="tambahPelanggaran()">Simpan Pelanggaran</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Catat Prestasi</h3>
+  <input id="santriPrestasi" placeholder="Nama Santri">
+  <input id="prestasi" placeholder="Prestasi">
+  <button onclick="tambahPrestasi()">Simpan Prestasi</button>
+</section>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="../kendali-firebase/firebase-init.js"></script>
+<script src="kesiswaan-logika.js"></script>
+
+</body>
+</html>

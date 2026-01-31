@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruang Kepala Labor Komputer</title>
+  <link rel="stylesheet" href="lab-style.css">
+</head>
+<body>
+
+<h2>Ruang Kepala Labor Komputer</h2>
+
+<section>
+  <h3>Tambah Inventaris</h3>
+  <input id="kode" placeholder="Kode Perangkat">
+  <input id="nama" placeholder="Nama Perangkat">
+  
+  <select id="kondisi">
+    <option value="">-- Kondisi --</option>
+    <option value="baik">Baik</option>
+    <option value="rusak">Rusak</option>
+  </select>
+
+  <button onclick="tambahPerangkat()">Simpan</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Jadwal Pemakaian Lab</h3>
+  <input id="kelas" placeholder="Kelas">
+  <input id="hari" placeholder="Hari">
+  <input id="jam" placeholder="Jam">
+  <button onclick="tambahJadwalLab()">Simpan Jadwal</button>
+</section>
+
+<hr>
+
+<section>
+  <h3>Daftar Perangkat</h3>
+  <div id="daftarPerangkat">Memuat...</div>
+</section>
+
+<hr>
+
+<section>
+  <h3>Daftar Jadwal Lab</h3>
+  <div id="daftarJadwal">Memuat...</div>
+</section>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="../kendali-firebase/firebase-init.js"></script>
+<script src="lab-logika.js"></script>
+
+</body>
+</html>

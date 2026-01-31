@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruang Kepala MA</title>
+  <link rel="stylesheet" href="madrasah-style.css">
+</head>
+<body>
+
+<h2>Ruang Kepala Madrasah Aliyah (MA)</h2>
+
+<section>
+  <h3>Daftar Kelas MA</h3>
+  <div id="daftarKelas">Memuat...</div>
+</section>
+
+<section>
+  <h3>Daftar Guru MA</h3>
+  <div id="daftarGuru">Memuat...</div>
+</section>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="../kendali-firebase/firebase-init.js"></script>
+<script src="madrasah-logika.js"></script>
+
+<script>
+  loadMadrasah("MA");
+</script>
+
+</body>
+</html>
